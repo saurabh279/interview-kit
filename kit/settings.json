@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(zsh -c:*)",
+      "Bash(zsh -ic:*)",
+      "Bash(zsh -lc:*)",
+      "Bash(bash -c:*)",
+      "Bash(bash -lc:*)",
+      "Bash(sh -c:*)"
+    ]
+  }
+}
