@@ -9,7 +9,7 @@ A plan-first, test-first way of working with Claude Code, plus a fast way to lea
 | Workflow (`kit/CLAUDE.md`) | Claude plans, waits for your "go", writes tests first (shows them failing, then passing), and reports what it did. Also: writing style, plan and report formats, debugging steps, safety rules. Installed as a marked block in the project's `CLAUDE.md`. |
 | `/task` | Turns a problem (pasted, a link, or a file) into a brief: rules, worked examples, edge cases, questions to read aloud to the interviewer, and a TDD plan. No code until you say go. Saves the instructions word for word, plus the decisions, in `requirements/`. |
 | `/overview` | Maps unfamiliar code: what it does, how one run flows, how to build/test/run it, files, tests, weak spots, where changes would go. Writes a code map into `CLAUDE.md`, plus `.claude/overview/OVERVIEW.md`, `.claude/overview/overview.html` (diagrams), and a claude.ai page when available. |
-| `/preflight` | Checks tools, build, tests, git and the secrets setup, then proposes which commands run freely and which always ask first. |
+| `/preflight` | Checks tools, build, tests, git and the secrets setup, then proposes which commands run freely and which always ask first. For Python, it picks venv, uv, Poetry or Pipenv from the project's files. |
 
 ## Get it onto the other computer
 

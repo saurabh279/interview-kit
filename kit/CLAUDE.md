@@ -117,7 +117,7 @@ Same rules: normal markdown, clickable links (to the new line numbers).
 
 - **Check your checks.** A script that finds nothing may itself be broken (wrong separator, wrong column). Try it on a case with a known answer first.
 - **Never take a bypass on your own.** If a system offers a way around a check (skip validation, a force flag, "send SKIP instead"), don't use it without the user's explicit OK; report it as a finding.
-- **Known false alarm:** if tests fail instantly right after an edit, an IDE may be rebuilding the same output folder at that moment (VS Code's Java tooling does this with Maven's `target/`). Rerun once before debugging.
+- **Known false alarm:** if tests fail instantly right after an edit, an IDE may be rebuilding the same output folder at that moment (VS Code's Java tooling does this with Maven's `target/`). Rerun once before debugging. In Python, `ModuleNotFoundError` for a package the project lists usually means the tests ran outside its environment; run them through it (`.venv/bin/python -m pytest`, `uv run pytest`).
 
 ## Outside effects (safety)
 

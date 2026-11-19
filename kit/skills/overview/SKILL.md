@@ -40,12 +40,12 @@ Every claim points to evidence: a `file:line` link, a command and its output, or
 **Sections** (the same in OVERVIEW.md and the HTML page):
 
 1. **30-second version** — what it does, in 2–3 plain sentences; language, framework, main libraries.
-2. **Build, test, run** — table: task | exact command | outside effects? | result now (real counts).
+2. **Build, test, run** — table: task | exact command | outside effects? | result now (real counts). For Python, name the environment tool (venv, uv, Poetry, Pipenv) and write commands through it (e.g. `uv run pytest`).
 3. **How one run flows** — a diagram, then 3–6 numbered steps with `file:line` links. Mark clearly where the code crosses to the outside (network, files, database).
 4. **Files** — table: file | role, in one line. Important files only; group the rest ("12 model classes in `src/models/`").
 5. **Tests** — table: test file | what it covers | number of tests. Then the gaps: important code with no tests.
 6. **Data and interfaces** — inputs and outputs: file formats and columns, endpoints and payloads, database tables, environment variables (names only).
-7. **Conventions** — patterns to follow when changing code (e.g. money as `BigDecimal`, errors as exceptions, where config lives, naming).
+7. **Conventions** — patterns to follow when changing code (e.g. money as `BigDecimal` in Java or `Decimal` in Python, errors as exceptions, where config lives, naming).
 8. **Weak spots** — fragile or surprising code, each with a link and one line on why (e.g. "a duplicate account silently overwrites the first: [Rules.java:15](src/Rules.java#L15)").
 9. **Where changes will likely land** — for a new rule, endpoint, or field: which files to touch, and in what order (tests first).
 10. **Questions for the interviewer** — what the code can't answer, phrased so the user can read them aloud.
