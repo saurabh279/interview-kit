@@ -34,6 +34,7 @@ for dir in "$KIT"/kit/skills/*/; do
 done
 check "K2 kit/CLAUDE.md starts with the start marker" [ "$(head -1 "$KIT/kit/CLAUDE.md" | cut -c1-${#START})" = "$START" ]
 check "K2 kit/CLAUDE.md ends with the end marker" [ "$(tail -1 "$KIT/kit/CLAUDE.md")" = "$END" ]
+check "K3 install.sh can be run directly (executable)" test -x "$INSTALL"
 
 echo "Fresh project"
 P="$(new_project)"
